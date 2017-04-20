@@ -1,1 +1,1 @@
-Welcome to the csdparty.github.io wiki!
+Welcome to the csdparty wiki!
